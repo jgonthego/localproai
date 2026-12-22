@@ -584,8 +584,8 @@
     "use_cases": [
       "scheduling"
     ],
-    "pricing": "$29.99/mo + tax; extra users $20/mo",
-    "pricing_checked": "2026-11-03",
+    "pricing": "$34.99/mo + tax; extra users $20/mo",
+    "pricing_checked": "2026-12-22",
     "best_for": "Barbers and stylists who want marketplace bookings.",
     "sponsored": false
   },
@@ -960,8 +960,8 @@
     "use_cases": [
       "website"
     ],
-    "pricing": "Promo from $1.99/mo (48-mo term), renews $10.99/mo",
-    "pricing_checked": "2026-11-03",
+    "pricing": "Promo from $2.99/mo (48-mo term), renews $10.99/mo",
+    "pricing_checked": "2026-12-22",
     "best_for": "Cheap AI-built website with hosting included.",
     "sponsored": false
   },
@@ -1366,6 +1366,88 @@
     "pricing": "Webchat $80/mo; Call Agent $200/mo; Call + Chat Bundle $250/mo",
     "pricing_checked": "2026-12-08",
     "best_for": "Salons and spas wanting an AI receptionist and website chat that books appointments.",
+    "sponsored": false
+  },
+  {
+    "name": "Upfirst",
+    "url": "https://upfirst.ai",
+    "source_url": "https://upfirst.ai/pricing",
+    "verticals": [
+      "contractors",
+      "realtors"
+    ],
+    "use_cases": [
+      "phone-answering",
+      "scheduling"
+    ],
+    "pricing": "Starter $24.95/mo (30 calls; $20/mo billed annually); Premium $59.95/mo (90 calls); Pro $159.95/mo (300 calls); Scale $299/mo (600 calls); 14-day free trial",
+    "pricing_checked": "2026-12-22",
+    "best_for": "Contractors and real estate agents wanting a low-cost AI receptionist that answers calls and books appointments.",
+    "sponsored": false
+  },
+  {
+    "name": "Marlie",
+    "url": "https://www.marlie.ai",
+    "source_url": "https://www.marlie.ai/pricing",
+    "verticals": [
+      "contractors",
+      "salons",
+      "realtors"
+    ],
+    "use_cases": [
+      "phone-answering",
+      "scheduling"
+    ],
+    "pricing": "Basic $49/mo (250 min); Standard $99/mo (500 min); Pro $199/mo (1,000 min); Premium $399/mo (2,000 min); 14-day free trial",
+    "pricing_checked": "2026-12-22",
+    "best_for": "Home-service contractors, salons and real estate offices wanting an AI receptionist that answers calls and books appointments.",
+    "sponsored": false
+  },
+  {
+    "name": "Restimate",
+    "url": "https://www.restimate.ai",
+    "source_url": "https://www.restimate.ai/pricing",
+    "verticals": [
+      "contractors"
+    ],
+    "use_cases": [
+      "quotes-estimates",
+      "invoicing-payments"
+    ],
+    "pricing": "Pro $29.99/mo or $299.99/yr; teammates $10/mo each",
+    "pricing_checked": "2026-12-22",
+    "best_for": "Remodelers, builders, trades and handymen wanting AI line-item estimates from a description or photos.",
+    "sponsored": false
+  },
+  {
+    "name": "Roomagen",
+    "url": "https://roomagen.com",
+    "source_url": "https://roomagen.com/pricing",
+    "verticals": [
+      "realtors"
+    ],
+    "use_cases": [
+      "virtual-staging"
+    ],
+    "pricing": "Free (6 one-time credits); Starter $12/mo (60 credits); Pro $29/mo (200 credits); Business $79/mo (700 credits)",
+    "pricing_checked": "2026-12-22",
+    "best_for": "Real estate agents wanting AI virtual staging, photo enhancement and virtual renovation for listings.",
+    "sponsored": false
+  },
+  {
+    "name": "BookingBee",
+    "url": "https://bookingbee.ai",
+    "source_url": "https://bookingbee.ai/pricing/",
+    "verticals": [
+      "salons"
+    ],
+    "use_cases": [
+      "phone-answering",
+      "scheduling"
+    ],
+    "pricing": "On The Go $0/mo pay as you go ($0.99/voice min, $0.09/message, plus $500 one-time setup); Standard $499/mo (600 voice min, 1,250 messages; $374/mo billed annually)",
+    "pricing_checked": "2026-12-22",
+    "best_for": "Salons, spas and barbers wanting an AI receptionist that answers calls and books into salon software.",
     "sponsored": false
   }
 ]
